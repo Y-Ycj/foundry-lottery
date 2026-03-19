@@ -103,8 +103,8 @@ foundryup
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPOSITORY_NAME.git
-cd YOUR_REPOSITORY_NAME
+git clone https://github.com/Y-Ycj/foundry-lottery
+cd foundry-lottery
 ```
 
 Install dependencies:
